@@ -10,3 +10,9 @@ sudo chmod 775 AI_extrapolation.sh
 ## Part 2: 帮助文档
 
 [查看帮助文档📄](https://github.com/AliceEngineerPro/AliceEngineerProPublic/blob/ReleaseMaster/public/work_space/explain/AI_extrapolation.md)
+
+---
+
+Tips:
+
+[脚本地址](https://github.com/AliceEngineerPro/AliceEngineerProPublic/blob/ReleaseMaster/public/work_space/script/AI_extrapolation.sh)
