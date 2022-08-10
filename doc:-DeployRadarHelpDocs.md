@@ -40,7 +40,7 @@
 >
 > TEL: +86-173-1308-3751
 >
-> E-mail: alice.engineer@yeah.net
+> E-mail: alice_engineer@yeah.net
 >
 > WeChat: AliceEngineerT
 >
