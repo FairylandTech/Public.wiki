@@ -250,7 +250,7 @@ python run.py &
 # 日志输入进程运行
 ## tty终端
 python run.py > {logger.path} &
-## shh终端
+## ssh终端
 nohup python run.py > {logger.path} 2>&1 &
 ```
 
